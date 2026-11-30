@@ -128,6 +128,13 @@
 .bo-book__like { width: 54px; height: 54px; }
 .bo-book__like.is-liked { color: var(--danger); border-color: var(--danger); }
 .bo-book__delivery { margin: 0; display: flex; align-items: center; gap: 10px; font-size: 14px; color: var(--ink2); }
+/* sold out: "tell me when it's back" */
+.bo-notify { margin: 0; display: flex; flex-direction: column; gap: 10px; padding: 14px 16px; border-radius: 16px; background: color-mix(in srgb, var(--gold) 12%, var(--surface)); border: 1px dashed color-mix(in srgb, var(--gold) 60%, transparent); }
+.bo-notify__text { margin: 0; display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 14px; }
+.bo-notify__text svg { color: var(--gold); flex: none; }
+.bo-notify__row { display: flex; gap: 10px; flex-wrap: wrap; }
+.bo-notify__row .bo-input { flex: 1 1 200px; height: 44px; }
+.bo-notify--done { flex-direction: row; align-items: center; color: var(--ok); font-weight: 700; font-size: 14px; background: color-mix(in srgb, var(--ok) 12%, var(--surface)); border-style: solid; border-color: transparent; }
 .bo-book__delivery svg { color: var(--accent); flex: none; }
 
 .bo-stepper {

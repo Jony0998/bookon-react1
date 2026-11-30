@@ -372,6 +372,12 @@ const uz = {
     live: "Jonli",
     liveHint: "Javoblar sahifani yangilamasdan chiqadi",
   },
+  notify: {
+    text: "Hozircha tugagan. Kelganda xabar beraylikmi?",
+    button: "Kelganda xabar bering",
+    placeholder: "Emailingiz",
+    done: "Kitob kelishi bilan {{email}} manziliga xabar beramiz.",
+  },
   live: {
     orderTitle: "Buyurtma {{no}}",
     orderStatus: { PAUSE: "Tasdiq kutilmoqda", PROCESS: "Tasdiqlandi va yoʻlga chiqdi", FINISH: "Yetkazildi", DELETE: "Bekor qilindi" },

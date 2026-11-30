@@ -373,6 +373,12 @@ const en: Locale = {
     live: "Live",
     liveHint: "Replies appear without reloading the page",
   },
+  notify: {
+    text: "Sold out for now. Shall we tell you when it's back?",
+    button: "Tell me when it's back",
+    placeholder: "Your email",
+    done: "We'll write to {{email}} as soon as the book is back.",
+  },
   live: {
     orderTitle: "Order {{no}}",
     orderStatus: { PAUSE: "Waiting for confirmation", PROCESS: "Confirmed and on the way", FINISH: "Delivered", DELETE: "Cancelled" },

@@ -52,6 +52,12 @@ class ProductService {
    return result.data;
  }
 
+ /** "Tell me when it's back" for a sold-out book; guests pass an email */
+ public async notifyMe(productId: string, lang: string, email?: string): Promise<{ subscribed: boolean; email: string }> {
+   const result = await axios.post(`${this.path}/product/${productId}/notify-me`, { lang, ...(email ? { email } : {}) }, { withCredentials: true });
+   return result.data;
+ }
+
  public async getProduct(productId: string): Promise<Product> {
      try {
        const url = `${this.path}/product/${productId}`;

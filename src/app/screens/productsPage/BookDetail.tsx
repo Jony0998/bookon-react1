@@ -5,6 +5,7 @@ import ProductService from "../../services/ProductService";
 import { Product, RecommendedBook } from "../../../lib/types/product";
 import { rememberViewed } from "../../../lib/recentlyViewed";
 import RecoNote from "../../components/ui/RecoNote";
+import NotifyMe from "./NotifyMe";
 import { useGlobals } from "../../hooks/useGlobals";
 import { useCart } from "../../context/CartContext";
 import { FREE_SHIPPING_FROM, SHIPPING_FEE, displayAuthor, effectivePrice, formatPrice } from "../../../lib/format";
@@ -211,6 +212,7 @@ export default function BookDetail({ openLogin }: { openLogin: () => void }) {
                 <HeartIcon size={22} filled={liked} />
               </button>
             </div>
+            {stock <= 0 ? <NotifyMe productId={book._id} /> : null}
             <p className="bo-book__delivery">
               <TruckIcon size={20} />
               {t("book.delivery", { amount: formatPrice(FREE_SHIPPING_FROM), fee: formatPrice(SHIPPING_FEE) })}
