@@ -379,6 +379,16 @@ const en: Locale = {
     placeholder: "Your email",
     done: "We'll write to {{email}} as soon as the book is back.",
   },
+  telegram: {
+    title: "Telegram notifications",
+    text: "Get order updates and the library's replies in Telegram. You can search books in the bot too.",
+    linkedText: "Order updates and replies arrive via @bookon_sale_bot.",
+    connect: "Connect Telegram",
+    open: "Open Telegram",
+    waiting: "Press “Start” in Telegram — this page updates by itself.",
+    linked: "Connected",
+    disconnect: "Disconnect",
+  },
   live: {
     orderTitle: "Order {{no}}",
     orderStatus: { PAUSE: "Waiting for confirmation", PROCESS: "Confirmed and on the way", FINISH: "Delivered", DELETE: "Cancelled" },

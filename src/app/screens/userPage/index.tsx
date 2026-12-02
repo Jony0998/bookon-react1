@@ -16,6 +16,7 @@ import { apiErrorText } from "../../../lib/apiError";
 import BookCover from "../../components/ui/BookCover";
 import { GirihPattern } from "../../components/ui/Girih";
 import { BoxIcon, CheckIcon, HeartIcon, UserIcon } from "../../components/ui/Icons";
+import TelegramCard from "./TelegramCard";
 import "../../../css/account.css";
 import "../../../css/profile.css";
 
@@ -334,6 +335,7 @@ export default function UserPage() {
           <SecurityPanel member={authMember} />
         ) : (
           <div id="me-panel-activity" role="tabpanel" aria-labelledby="me-tab-activity" className="bo-me__panel bo-me__activity">
+            <TelegramCard />
             <section className="bo-card bo-me__section">
               <div className="bo-me__section-head">
                 <span className="bo-me__section-title"><BoxIcon size={20} />{t("profile.recentOrders")}</span>

@@ -379,6 +379,16 @@ const ru: Locale = {
     placeholder: "Ваш email",
     done: "Как только книга появится, напишем на {{email}}.",
   },
+  telegram: {
+    title: "Уведомления в Telegram",
+    text: "Получайте статусы заказов и ответы библиотеки в Telegram. В боте можно и искать книги.",
+    linkedText: "Статусы заказов и ответы библиотеки приходят через @bookon_sale_bot.",
+    connect: "Подключить Telegram",
+    open: "Открыть Telegram",
+    waiting: "Нажмите «Start» в Telegram — здесь всё обновится само.",
+    linked: "Подключено",
+    disconnect: "Отключить",
+  },
   live: {
     orderTitle: "Заказ {{no}}",
     orderStatus: { PAUSE: "Ждёт подтверждения", PROCESS: "Подтверждён и в пути", FINISH: "Доставлен", DELETE: "Отменён" },

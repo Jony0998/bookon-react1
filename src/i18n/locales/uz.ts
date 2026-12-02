@@ -378,6 +378,16 @@ const uz = {
     placeholder: "Emailingiz",
     done: "Kitob kelishi bilan {{email}} manziliga xabar beramiz.",
   },
+  telegram: {
+    title: "Telegram bildirishnomalari",
+    text: "Buyurtma holati va kutubxona javoblarini Telegram’da oling. Botdan kitob qidirsa ham boʻladi.",
+    linkedText: "Buyurtma holati va kutubxona javoblari @bookon_sale_bot orqali keladi.",
+    connect: "Telegram’ni ulash",
+    open: "Telegram’ni ochish",
+    waiting: "Telegram’da “Start” tugmasini bosing — shu yerda oʻzi yangilanadi.",
+    linked: "Ulangan",
+    disconnect: "Uzish",
+  },
   live: {
     orderTitle: "Buyurtma {{no}}",
     orderStatus: { PAUSE: "Tasdiq kutilmoqda", PROCESS: "Tasdiqlandi va yoʻlga chiqdi", FINISH: "Yetkazildi", DELETE: "Bekor qilindi" },

@@ -131,6 +131,16 @@ a.bo-me__stat:hover { transform: translateY(-3px); border-color: var(--accent); 
 
 .bo-field label { font-size: 14px; font-weight: 700; }
 .bo-field small { font-size: 12px; font-weight: 500; }
+/* Telegram card (TelegramCard.tsx) */
+.bo-tg { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
+.bo-tg .bo-me__section-head { width: 100%; margin-bottom: 0; }
+.bo-tg__text { margin: 0; line-height: 1.6; }
+.bo-tg__on { display: inline-flex; align-items: center; gap: 6px; color: var(--ok); font-weight: 800; font-size: 14px; }
+.bo-tg__wait { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; font-weight: 700; font-size: 14px; }
+.bo-tg__dot { width: 10px; height: 10px; border-radius: 99px; background: var(--gold); animation: bo-tg-pulse 1.4s infinite ease-in-out; }
+@keyframes bo-tg-pulse { 50% { opacity: 0.3; } }
+@media (prefers-reduced-motion: reduce) { .bo-tg__dot { animation: none; } }
+
 .bo-field__error { color: var(--danger); font-weight: 700 !important; }
 .bo-field.has-error .bo-input { border-color: var(--danger); }
 
